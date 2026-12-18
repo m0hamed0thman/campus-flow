@@ -1,0 +1,293 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "name": "Software Engineering",
+      "code": "SE301",
+      "instructor": "Dr. Amira Khalil",
+      "color": "#4650D8",
+      "description": "Requirements, design patterns, testing and agile delivery in a team project."
+    },
+    {
+      "id": 2,
+      "name": "Machine Learning",
+      "code": "CS352",
+      "instructor": "Dr. Karim Saleh",
+      "color": "#12877F",
+      "description": "Supervised and unsupervised learning, model evaluation and neural networks."
+    },
+    {
+      "id": 3,
+      "name": "Mobile App Development",
+      "code": "IS341",
+      "instructor": "Eng. Mona Fathy",
+      "color": "#D2573B",
+      "description": "Building cross-platform apps: layouts, state management and device APIs."
+    },
+    {
+      "id": 4,
+      "name": "Database Systems",
+      "code": "IS311",
+      "instructor": "Dr. Tarek Nabil",
+      "color": "#B7791F",
+      "description": "Relational modelling, normalization, SQL and transaction management."
+    },
+    {
+      "id": 5,
+      "name": "Human-Computer Interaction",
+      "code": "IS362",
+      "instructor": "Dr. Layla Mansour",
+      "color": "#8A4FA0",
+      "description": "User research, prototyping, usability testing and interface evaluation."
+    },
+    {
+      "id": 6,
+      "name": "Operating Systems",
+      "code": "CS321",
+      "instructor": "Dr. Omar Ezzat",
+      "color": "#3C8D5A",
+      "description": "Processes, scheduling, memory management and file systems."
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Submit SRS document draft",
+      "description": "Functional and non-functional requirements, use cases and the glossary.",
+      "courseId": 1,
+      "dueDate": "2026-12-15",
+      "priority": "high",
+      "status": "todo",
+      "createdAt": "2026-11-23T09:15:00.000Z",
+      "updatedAt": "2026-12-13T21:27:03.375Z",
+      "completedAt": null
+    },
+    {
+      "id": 2,
+      "title": "Sprint retrospective notes",
+      "description": "Write what went well, what did not, and two actions for the next sprint.",
+      "courseId": 1,
+      "dueDate": "2026-12-12",
+      "priority": "medium",
+      "status": "todo",
+      "createdAt": "2026-11-24T09:15:00.000Z",
+      "updatedAt": "2026-12-13T21:27:02.035Z",
+      "completedAt": null
+    },
+    {
+      "id": 3,
+      "title": "UML class diagrams",
+      "description": "Class diagrams for the booking module.",
+      "courseId": 1,
+      "dueDate": "2026-12-08",
+      "priority": "medium",
+      "status": "todo",
+      "createdAt": "2026-11-25T09:15:00.000Z",
+      "updatedAt": "2026-12-13T21:26:59.355Z",
+      "completedAt": null
+    },
+    {
+      "id": 4,
+      "title": "Peer review of sprint backlog",
+      "description": "Review the backlog of the neighbouring team and leave comments.",
+      "courseId": 1,
+      "dueDate": "2026-12-11",
+      "priority": "low",
+      "status": "todo",
+      "createdAt": "2026-11-26T09:15:00.000Z",
+      "updatedAt": "2026-12-13T21:27:00.916Z",
+      "completedAt": null
+    },
+    {
+      "id": 5,
+      "title": "Linear regression lab report",
+      "description": "Fit the housing dataset, plot residuals and discuss the error metrics.",
+      "courseId": 2,
+      "dueDate": "2026-12-17",
+      "priority": "high",
+      "status": "todo",
+      "createdAt": "2026-11-27T09:15:00.000Z",
+      "updatedAt": "2026-12-09T15:15:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 6,
+      "title": "Read chapter 5: neural networks",
+      "description": "Focus on backpropagation and activation functions.",
+      "courseId": 2,
+      "dueDate": "2026-12-14",
+      "priority": "low",
+      "status": "in-progress",
+      "createdAt": "2026-11-28T09:15:00.000Z",
+      "updatedAt": "2026-12-08T11:15:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 7,
+      "title": "Kaggle mini-competition entry",
+      "description": "Submit one model with a short write-up of the feature engineering.",
+      "courseId": 2,
+      "dueDate": "2026-12-22",
+      "priority": "medium",
+      "status": "todo",
+      "createdAt": "2026-11-29T09:15:00.000Z",
+      "updatedAt": "2026-12-13T12:15:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 8,
+      "title": "Build task list screen",
+      "description": "ListView with swipe to complete and a floating add button.",
+      "courseId": 3,
+      "dueDate": "2026-12-16",
+      "priority": "high",
+      "status": "in-progress",
+      "createdAt": "2026-11-30T09:15:00.000Z",
+      "updatedAt": "2026-12-12T13:15:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 9,
+      "title": "Set up Firebase authentication",
+      "description": "Email sign-in and password reset flow.",
+      "courseId": 3,
+      "dueDate": "2026-12-10",
+      "priority": "high",
+      "status": "completed",
+      "createdAt": "2026-12-01T09:15:00.000Z",
+      "updatedAt": "2026-12-10T15:15:00.000Z",
+      "completedAt": "2026-12-10T15:15:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "State management quiz prep",
+      "description": "Provider and Riverpod: when to use which.",
+      "courseId": 3,
+      "dueDate": "2026-12-19",
+      "priority": "medium",
+      "status": "todo",
+      "createdAt": "2026-11-23T09:15:00.000Z",
+      "updatedAt": "2026-12-10T15:15:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 11,
+      "title": "ER diagram for library system",
+      "description": "Entities, relationships and cardinalities for members, books and loans.",
+      "courseId": 4,
+      "dueDate": "2026-12-11",
+      "priority": "high",
+      "status": "todo",
+      "createdAt": "2026-11-24T09:15:00.000Z",
+      "updatedAt": "2026-12-09T11:15:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 12,
+      "title": "SQL joins practice set",
+      "description": "Inner, outer and self joins on the sample schema.",
+      "courseId": 4,
+      "dueDate": "2026-12-18",
+      "priority": "low",
+      "status": "completed",
+      "createdAt": "2026-11-25T09:15:00.000Z",
+      "updatedAt": "2026-12-12T15:15:00.000Z",
+      "completedAt": "2026-12-12T15:15:00.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Normalization worksheet",
+      "description": "Bring the three given tables to 3NF.",
+      "courseId": 4,
+      "dueDate": "2026-12-20",
+      "priority": "medium",
+      "status": "todo",
+      "createdAt": "2026-11-26T09:15:00.000Z",
+      "updatedAt": "2026-12-13T13:15:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 14,
+      "title": "Usability test plan",
+      "description": "Tasks, participants, success metrics and the test script.",
+      "courseId": 5,
+      "dueDate": "2026-12-15",
+      "priority": "medium",
+      "status": "in-progress",
+      "createdAt": "2026-11-27T09:15:00.000Z",
+      "updatedAt": "2026-12-12T14:15:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 15,
+      "title": "Heuristic evaluation report",
+      "description": "Evaluate the campus portal against the ten usability heuristics.",
+      "courseId": 5,
+      "dueDate": "2026-12-25",
+      "priority": "high",
+      "status": "todo",
+      "createdAt": "2026-11-28T09:15:00.000Z",
+      "updatedAt": "2026-12-11T15:15:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 16,
+      "title": "Wireframes for the campus app",
+      "description": "Low-fidelity wireframes for five key screens.",
+      "courseId": 5,
+      "dueDate": "2026-12-09",
+      "priority": "medium",
+      "status": "completed",
+      "createdAt": "2026-11-29T09:15:00.000Z",
+      "updatedAt": "2026-12-08T15:15:00.000Z",
+      "completedAt": "2026-12-08T15:15:00.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Process scheduling assignment",
+      "description": "Simulate round robin and shortest job first and compare waiting times.",
+      "courseId": 6,
+      "dueDate": "2026-12-21",
+      "priority": "high",
+      "status": "todo",
+      "createdAt": "2026-11-30T09:15:00.000Z",
+      "updatedAt": "2026-12-09T12:15:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 18,
+      "title": "Deadlock detection summary",
+      "description": "One-page summary with a resource allocation graph.",
+      "courseId": 6,
+      "dueDate": "2026-12-08",
+      "priority": "low",
+      "status": "completed",
+      "createdAt": "2026-12-01T09:15:00.000Z",
+      "updatedAt": "2026-12-13T15:15:00.000Z",
+      "completedAt": "2026-12-13T15:15:00.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Midterm revision plan",
+      "description": "Split chapters 1 to 6 over the available study days.",
+      "courseId": 6,
+      "dueDate": "2026-12-23",
+      "priority": "medium",
+      "status": "todo",
+      "createdAt": "2026-11-23T09:15:00.000Z",
+      "updatedAt": "2026-12-13T14:15:00.000Z",
+      "completedAt": null
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "name": "Dalia Osama",
+    "email": "dalyaasamh22@gmail.com",
+    "university": "Monofia University",
+    "faculty": "Faculty of Computers and Information",
+    "level": "Fourth year",
+    "bio": "Software engineering student who plans every semester in Campus Flow.",
+    "theme": "light",
+    "weeklyGoal": 8
+  }
+}
