@@ -2,7 +2,7 @@
   "courses": [
     {
       "id": 1,
-      "name": "Software Engineering",
+      "name": "Emad Rashad Othman",
       "code": "SE301",
       "instructor": "Dr. Amira Khalil",
       "color": "#4650D8",
@@ -93,9 +93,9 @@
       "courseId": 1,
       "dueDate": "2026-12-11",
       "priority": "low",
-      "status": "todo",
+      "status": "in-progress",
       "createdAt": "2026-11-26T09:15:00.000Z",
-      "updatedAt": "2026-12-13T21:27:00.916Z",
+      "updatedAt": "2026-12-19T03:47:25.774Z",
       "completedAt": null
     },
     {
@@ -281,13 +281,13 @@
   ],
   "profile": {
     "id": 1,
-    "name": "Dalia Osama",
-    "email": "dalyaasamh22@gmail.com",
+    "name": "Menna Mosaad",
+    "email": "menaa.mosaad@ci.menofia.edu.eg",
     "university": "Monofia University",
     "faculty": "Faculty of Computers and Information",
     "level": "Fourth year",
-    "bio": "Software engineering student who plans every semester in Campus Flow.",
-    "theme": "light",
+    "bio": "Demonstrator at the Faculty of Computers and Information, Menoufia University, and Front-End Developer specializing in React.js. \n I have a Keen interest In AI and Continuously Study Independently to enhance my technical and creative skills. ",
+    "theme": "dark",
     "weeklyGoal": 8
   }
 }
