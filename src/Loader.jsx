@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 import "./Loader.css";
-import data from "/home/mohamed-hassan/Desktop/campus-flow/db.json";
+import data from "../db.json";
 
 const firstName = data.profile.name.split(" ")[0];
 const TEXT = `Hello ${firstName}\nBoycott Israel and keep sharing about Gaza.`;
