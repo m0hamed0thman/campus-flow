@@ -2,51 +2,51 @@
   "courses": [
     {
       "id": 1,
-      "name": "Emad Rashad Othman",
+      "name": "تعلم التفكير القويم و المغالطات المنطقية",
       "code": "SE301",
-      "instructor": "Dr. Amira Khalil",
+      "instructor": "Dr. Emad Rashad Othman",
       "color": "#4650D8",
-      "description": "Requirements, design patterns, testing and agile delivery in a team project."
+      "description": "حرر عقلك من التضليل و تعلم فن التفكير النقدى"
     },
     {
       "id": 2,
-      "name": "Machine Learning",
+      "name": "الالتزام الذاتى و الخروج من التشظي",
       "code": "CS352",
-      "instructor": "Dr. Karim Saleh",
+      "instructor": "Dr. Emad Rashad Othman",
       "color": "#12877F",
-      "description": "Supervised and unsupervised learning, model evaluation and neural networks."
+      "description": "من الفوضى الى الانجاز"
     },
     {
       "id": 3,
-      "name": "Mobile App Development",
+      "name": "قناديل ملك الجليل",
       "code": "IS341",
-      "instructor": "Eng. Mona Fathy",
+      "instructor": "إبراهيم نصر الله",
       "color": "#D2573B",
-      "description": "Building cross-platform apps: layouts, state management and device APIs."
+      "description": "الرواية السابعة في مشروعه الروائي (الملهاة الفلسطينية) إلى جانب زمن الخيول البيضاء، طفل الممحاة، طيور الحذر، زيتون الشوارع، أعراس آمنة، وتحت شمس الضحى. وبصدور هذه الرواية تكون الملهاة الفلسطينية قد غطت مساحة زمنية روحية ووطنية وإنسانية على مدى 250 عاما من تاريخ فلسطين الحديث."
     },
     {
       "id": 4,
-      "name": "Database Systems",
+      "name": "التعافي من الكمالية وجلد الذات",
       "code": "IS311",
-      "instructor": "Dr. Tarek Nabil",
+      "instructor": "Dr. Emad Rashad Othman",
       "color": "#B7791F",
-      "description": "Relational modelling, normalization, SQL and transaction management."
+      "description": "دورة عملية للتعافي من الكمالية وجلد الذات وتعتبر حجر الزواية من مسار التعافي من الكمالية والسمات الوسواسية"
     },
     {
       "id": 5,
-      "name": "Human-Computer Interaction",
+      "name": "المسلمون: التاريخ والحضارة - المرحلة الأولى",
       "code": "IS362",
-      "instructor": "Dr. Layla Mansour",
+      "instructor": "أ. أحمد سالم",
       "color": "#8A4FA0",
-      "description": "User research, prototyping, usability testing and interface evaluation."
+      "description": "المسلمون: التاريخ والحضارة - المرحلة الأولى\n\nمن الخلافة الراشدة إلى سقوط الدولة الأموية\n\nرحلة معرفية تاريخية نقدية في عصر صدر الإسلام وبني أمية، تهدف إلى مقاربة الحدث التاريخي وتعيين كيف كان، وفهم أدوار الأشخاص وما فعلوه، للكشف عن الواقعة التاريخية بصرامة منهجية، بعيدًا عن الأحكام المسبقة والتحيزات المعرفية."
     },
     {
       "id": 6,
-      "name": "Operating Systems",
+      "name": "Senior Front-End Couese",
       "code": "CS321",
-      "instructor": "Dr. Omar Ezzat",
+      "instructor": "Kent C. Dodds",
       "color": "#3C8D5A",
-      "description": "Processes, scheduling, memory management and file systems."
+      "description": "Focus: Deep architecture, React 19, TypeScript, Suspense, performance optimization, advanced component patterns, and building React Server Components from scratch."
     }
   ],
   "tasks": [
@@ -285,9 +285,9 @@
     "email": "menaa.mosaad@ci.menofia.edu.eg",
     "university": "Monofia University",
     "faculty": "Faculty of Computers and Information",
-    "level": "Fourth year",
+    "level": "Postgraduate",
     "bio": "Demonstrator at the Faculty of Computers and Information, Menoufia University, and Front-End Developer specializing in React.js. \n I have a Keen interest In AI and Continuously Study Independently to enhance my technical and creative skills. ",
-    "theme": "dark",
+    "theme": "light",
     "weeklyGoal": 8
   }
 }
